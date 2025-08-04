@@ -1,0 +1,7 @@
+{
+  "symbol": "XAUUSD",
+  "action": "BUY",
+  "source": "https://example.com/news/gold",
+  "timestamp": "2025-08-03T17:30:00Z",
+  "version": "1.3"
+}

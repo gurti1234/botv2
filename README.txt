@@ -1,0 +1,1 @@
+For deployment on Render or Replit. Python 3.9+, Flask. Launch with: python app.py
